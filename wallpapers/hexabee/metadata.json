@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "linuxscoop@hotmail.com",
+                "Name": "linuxscoop"
+            }
+        ],
+        "Id": "Hexabee",
+        "License": "CC-BY-SA-4.0",
+        "Name": "Hexabee"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": "#559ccf"
+}

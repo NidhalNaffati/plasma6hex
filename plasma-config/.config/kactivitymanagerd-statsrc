@@ -1,0 +1,5 @@
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-b4118f92-293c-46fe-a69d-05b415e872f7]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.kwrite.desktop,org.kde.konsole.desktop,org.kde.discover.desktop,google-chrome.desktop,code.desktop,jetbrains-idea-9a5eae1d-2623-49b7-b41c-d21a3ed458a8.desktop,org.onlyoffice.desktopeditors.desktop,io.beekeeperstudio.Studio.desktop,org.filezillaproject.Filezilla.desktop,org.kde.plasma.emojier.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.kwrite.desktop,org.kde.konsole.desktop,org.kde.discover.desktop,google-chrome.desktop,code.desktop,jetbrains-idea-9a5eae1d-2623-49b7-b41c-d21a3ed458a8.desktop,org.onlyoffice.desktopeditors.desktop,io.beekeeperstudio.Studio.desktop,org.filezillaproject.Filezilla.desktop,org.kde.plasma.emojier.desktop

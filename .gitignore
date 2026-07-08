@@ -1,0 +1,37 @@
+# Original zip archives (redundant with extracted dirs)
+*.zip
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor files
+*~
+*.swp
+*.swo
+*.lock
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# System/Avatar files (user-specific)
+.face
+.face.icon
+
+# Config files with absolute symlinks to user home
+# (gtk-4.0/assets and gtk-dark.css were symlinked
+#  to /home/lsteam/.themes/ but have been replaced
+#  with actual file copies)
