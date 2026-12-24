@@ -35,18 +35,18 @@ ForegroundPositive=39,174,96
 ForegroundVisited=127,140,141
 
 [Colors:Complementary]
-BackgroundAlternate=238,238,238
-BackgroundNormal=255,255,255
-DecorationFocus=49,91,239
-DecorationHover=83,143,255
-ForegroundActive=61,174,233
-ForegroundInactive=120,120,120
-ForegroundLink=41,128,185
-ForegroundNegative=218,68,83
-ForegroundNeutral=246,116,0
-ForegroundNormal=36,36,36
-ForegroundPositive=39,174,96
-ForegroundVisited=127,140,141
+BackgroundAlternate=55,55,55
+BackgroundNormal=44,44,44
+DecorationFocus=91,155,248
+DecorationHover=91,155,248
+ForegroundActive=246,116,0
+ForegroundInactive=136,136,136
+ForegroundLink=91,155,248
+ForegroundNegative=237,21,21
+ForegroundNeutral=201,206,59
+ForegroundNormal=222,222,222
+ForegroundPositive=17,209,22
+ForegroundVisited=91,155,248
 
 [Colors:Header]
 BackgroundAlternate=232,232,232
@@ -137,7 +137,7 @@ DirSelectDialog Size=822,571
 Splitter State=\x00\x00\x00\xff\x00\x00\x00\x01\x00\x00\x00\x02\x00\x00\x00\x8e\x00\x00\x02\xa8\x00\xff\xff\xff\xff\x01\x00\x00\x00\x01\x00
 
 [General]
-ColorSchemeHash=8f0610d9aa26494944ba9a975abd44d13506d683
+ColorSchemeHash=e15d14984987aba78f79e154a2e70f992013d385
 XftHintStyle=hintslight
 XftSubPixel=rgb
 fixed=Adwaita Mono,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
@@ -167,7 +167,7 @@ Sort directories first=true
 Sort hidden files last=false
 Sort reversed=false
 Speedbar Width=140
-View Style=DetailTree
+View Style=Simple
 
 [KScreen]
 ScreenScaleFactors=Virtual-1=1;

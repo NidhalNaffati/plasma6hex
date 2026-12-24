@@ -15,5 +15,6 @@
         "Name": "Colloid-dark",
         "Version": "0.1",
         "Website": "https://github.com/vinceliuice/Colloid-kde"
-    }
+    },
+    "X-Plasma-API": "5.0"
 }

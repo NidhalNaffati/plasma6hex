@@ -25,15 +25,19 @@ DialogWidth=720
 [Containments][243][Applets][244][Configuration][General]
 launchers=preferred://filemanager,preferred://browser,applications:org.kde.konsole.desktop
 
-[Containments][243][Applets][357]
+[Containments][243][Applets][361]
 immutability=1
-plugin=org.kde.plasma.kickerdash
+plugin=AndromedaLauncher
 
-[Containments][243][Applets][357][Configuration][ConfigDialog]
+[Containments][243][Applets][361][Configuration]
+popupHeight=501
+popupWidth=643
+
+[Containments][243][Applets][361][Configuration][ConfigDialog]
 DialogHeight=540
 DialogWidth=720
 
-[Containments][243][Applets][357][Configuration][General]
+[Containments][243][Applets][361][Configuration][General]
 activationIndicator=false
 customButtonImage=fedora-logo-icon
 customGreeting=Breathe. Focus. Start.
@@ -47,7 +51,7 @@ useCustomButtonImage=true
 useSystemFontSettings=true
 
 [Containments][243][General]
-AppletOrder=357;244
+AppletOrder=361;244
 
 [Containments][295]
 activityId=
@@ -65,7 +69,7 @@ immutability=1
 lastScreen=0
 location=4
 plugin=org.kde.plasma.systemtray
-popupHeight=436
+popupHeight=471
 popupWidth=432
 wallpaperplugin=org.kde.image
 
@@ -146,13 +150,18 @@ plugin=org.kde.plasma.bluetooth
 immutability=1
 plugin=org.kde.plasma.clipboard
 
+[Containments][295][Applets][296][Applets][362]
+immutability=1
+plugin=org.kde.plasma.dwellclicker
+
 [Containments][295][Applets][296][ConfigDialog]
 DialogHeight=540
 DialogWidth=720
 
 [Containments][295][Applets][296][General]
-extraItems=org.kde.plasma.notifications,org.kde.plasma.manage-inputmethod,org.kde.plasma.networkmanagement,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.plasma.devicenotifier,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.weather,org.kde.plasma.clipboard
-knownItems=org.kde.plasma.notifications,org.kde.plasma.manage-inputmethod,org.kde.plasma.clipboard,org.kde.plasma.networkmanagement,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.plasma.mediacontroller,org.kde.plasma.devicenotifier,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.weather
+disabledStatusNotifiers=Discover Notifier_org.kde.DiscoverNotifier
+extraItems=org.kde.plasma.notifications,org.kde.plasma.manage-inputmethod,org.kde.plasma.networkmanagement,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.plasma.devicenotifier,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.weather,org.kde.plasma.clipboard,org.kde.plasma.dwellclicker
+knownItems=org.kde.plasma.notifications,org.kde.plasma.manage-inputmethod,org.kde.plasma.clipboard,org.kde.plasma.networkmanagement,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.plasma.mediacontroller,org.kde.plasma.devicenotifier,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.weather,org.kde.plasma.dwellclicker
 shownItems=org.kde.plasma.clipboard
 
 [Containments][295][Applets][314]
@@ -247,8 +256,9 @@ length=10
 AppletOrder=353;346;347;348
 
 [Containments][354]
+ItemGeometries-1536x864=Applet-356:384,16,768,304,0;
 ItemGeometries-1920x1080=Applet-356:576,16,768,304,0;
-ItemGeometriesHorizontal=Applet-356:576,16,768,304,0;
+ItemGeometriesHorizontal=Applet-356:384,16,768,304,0;
 activityId=b4118f92-293c-46fe-a69d-05b415e872f7
 formfactor=0
 immutability=1
@@ -272,9 +282,6 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][354][General]
-changedPositions={"desktop:/J6":["1920x1080","0","2"],"desktop:/J6.zip":["1920x1080","0","0"],"desktop:/demo.mp4":["1920x1080","5","1"],"desktop:/demo_compressed.mp4":["1920x1080","0","3"],"desktop:/disable_battery_conservation_mode.sh":["1920x1080","2","1"],"desktop:/enable_battery_conservation_mode.sh":["1920x1080","2","2"],"desktop:/playwright-gke-t6-28550270567":["1920x1080","1","3"],"desktop:/playwright-gke-t6-28550270567.zip":["1920x1080","4","1"],"desktop:/stage.zip":["1920x1080","0","1"],"desktop:/trivy-app-image-report-28550270567":["1920x1080","1","0"],"desktop:/trivy-app-image-report-28550270567.zip":["1920x1080","4","2"],"desktop:/trivy-pw-image-report-28550270567":["1920x1080","1","1"],"desktop:/trivy-pw-image-report-28550270567.zip":["1920x1080","4","3"],"desktop:/zap-dast-28550270567":["1920x1080","1","2"],"desktop:/zap-dast-28550270567.zip":["1920x1080","4","4"]}
-lastResolution=1920x1080
-positions={"1920x1080":["6","17","desktop:/J6","0","2","desktop:/playwright-gke-t6-28550270567.zip","4","1","desktop:/zap-dast-28550270567","1","2","desktop:/flatpak-apps.txt","0","1","desktop:/trivy-pw-image-report-28550270567.zip","4","3","desktop:/zap-dast-28550270567.zip","4","4","desktop:/trivy-app-image-report-28550270567","1","0","desktop:/stage.zip","0","1","desktop:/demo.mp4","5","1","desktop:/demo_compressed.mp4","0","3","desktop:/enable_battery_conservation_mode.sh","2","2","desktop:/playwright-gke-t6-28550270567","1","3","desktop:/konsole-main.zip","0","2","desktop:/mayam","0","0","desktop:/disable_battery_conservation_mode.sh","2","1","desktop:/trivy-app-image-report-28550270567.zip","4","2","desktop:/J6.zip","0","0","desktop:/trivy-pw-image-report-28550270567","1","1"]}
 sortMode=-1
 
 [Containments170Appletsts][229][Configuration][General]
@@ -298,4 +305,3 @@ volume_widget_title=false
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/demo.mp4,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://playwright-gke-t6-28550270567.zip,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://trivy-pw-image-report-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/zap-dast-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/trivy-pw-image-report-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://zap-dast-28550270567.zip,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/trivy-app-image-report-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/J6,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://zap-dast-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://trivy-app-image-report-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://playwright-gke-t6-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://stage.zip,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/demo_compressed.mp4,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/J6.zip,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/playwright-gke-t6-28550270567,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop:/stage.zip,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://trivy-app-image-report-28550270567.zip,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://enable_battery_conservation_mode.sh,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://disable_battery_conservation_mode.sh,0,b4118f92-293c-46fe-a69d-05b415e872f7,desktop://trivy-pw-image-report-28550270567.zip,0,b4118f92-293c-46fe-a69d-05b415e872f7

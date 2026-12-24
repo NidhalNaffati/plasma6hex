@@ -76,6 +76,20 @@ sudo dnf install -y fedora-workstation-repositories
 sudo dnf config-manager setopt google-chrome.enabled=1
 
 # ------------------------------------------------------------------
+# Add Cursor repository
+# ------------------------------------------------------------------
+print_status "Adding Cursor repository..."
+sudo tee /etc/yum.repos.d/cursor.repo > /dev/null <<EOF
+[cursor]
+name=Cursor
+baseurl=https://downloads.cursor.com/yumrepo
+enabled=1
+gpgcheck=1
+gpgkey=https://downloads.cursor.com/keys/anysphere.asc
+repo_gpgcheck=1
+EOF
+
+# ------------------------------------------------------------------
 # Step 7: Install all manually installed packages
 # ------------------------------------------------------------------
 print_status "Installing packages..."
@@ -99,6 +113,25 @@ FEDORA_PACKAGES=(
   # Apps
   google-chrome-stable
   code
+  cursor
+  yakuake
+
+  # Build tools
+  cmake
+  dkms
+  gcc
+  gcc-c++
+  make
+  kernel-devel
+  kernel-headers
+  libffi-devel
+  openssl-devel
+  python3-devel
+  zlib-devel
+
+  # Fonts and icons
+  fira-code-fonts
+  numix-icon-theme-circle
 
   # NVIDIA (via RPM Fusion)
   akmod-nvidia
@@ -108,7 +141,14 @@ FEDORA_PACKAGES=(
   xorg-x11-drv-nvidia-power
   nvidia-settings
   intel-media-driver
+  libva-utils
+
+  # Codecs
+  gstreamer1-plugin-openh264
+  gstreamer1-plugins-bad-free-extras
   gstreamer1-plugins-bad-freeworld
+  gstreamer1-plugins-good-extras
+  gstreamer1-plugins-good-qt
 )
 
 DOCKER_PACKAGES=(
@@ -122,6 +162,8 @@ DOCKER_PACKAGES=(
 
 GOOGLE_CLOUD_PACKAGES=(
   google-cloud-cli
+  google-cloud-cli-gke-gcloud-auth-plugin
+  kubectl
 )
 
 HASHICORP_PACKAGES=(
@@ -130,11 +172,27 @@ HASHICORP_PACKAGES=(
 
 sudo dnf install -y "${FEDORA_PACKAGES[@]}" || print_warning "Some Fedora packages failed"
 
+# RPM Fusion's ffmpeg replaces Fedora's ffmpeg-free
+sudo dnf install -y --allowerasing ffmpeg || print_warning "ffmpeg failed"
+
 sudo dnf install -y "${DOCKER_PACKAGES[@]}" || print_warning "Some Docker packages failed"
 
 sudo dnf install -y "${GOOGLE_CLOUD_PACKAGES[@]}" || print_warning "Some Google Cloud packages failed"
 
 sudo dnf install -y "${HASHICORP_PACKAGES[@]}" || print_warning "Some HashiCorp packages failed"
+
+# ------------------------------------------------------------------
+# Use TLP for power management (it conflicts with tuned)
+# ------------------------------------------------------------------
+print_status "Setting up TLP..."
+if rpm -q tuned > /dev/null 2>&1; then
+    sudo dnf remove -y tuned tuned-ppd
+fi
+if sudo dnf install -y tlp tlp-rdw; then
+    sudo systemctl enable --now tlp || print_warning "TLP service enable failed"
+else
+    print_warning "TLP failed to install"
+fi
 
 # ------------------------------------------------------------------
 # Step 8: Enable Docker service

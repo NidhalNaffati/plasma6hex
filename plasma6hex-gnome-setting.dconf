@@ -2,12 +2,18 @@
 screen-reader-enabled=false
 
 [org/gnome/desktop/interface]
-color-scheme='default'
+color-scheme='prefer-light'
+cursor-blink=true
+cursor-blink-time=1000
 cursor-size=24
+cursor-theme='Colloid-cursors'
+document-font-name='Adwaita Sans  10'
 enable-animations=true
-font-name='Adwaita Sans,  10'
+font-name='Adwaita Sans  10'
+gtk-im-module=''
 gtk-theme='Colloid-Light'
 icon-theme='Colloid-Light'
+monospace-font-name='Adwaita Mono  10'
 scaling-factor=uint32 1
 text-scaling-factor=1.0
 toolbar-style='text'

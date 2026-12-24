@@ -40,10 +40,17 @@ print_success "Git identity configured: Nidhal Naffati <nidhalnaffati@gmail.com>
 # ------------------------------------------------------------------
 print_status "Setting git defaults..."
 git config --global init.defaultBranch main
-git config --global pull.rebase true
+git config --global pull.rebase false
 git config --global fetch.prune true
 git config --global diff.colorMoved zebra
 git config --global core.pager "less -FRX"
+
+# VS Code as diff and merge tool
+git config --global diff.tool vscode
+git config --global difftool.vscode.cmd 'code --wait --diff $LOCAL $REMOTE'
+git config --global merge.tool vscode
+git config --global mergetool.vscode.cmd 'code --wait $MERGED'
+git config --global mergetool.prompt false
 
 print_success "Git defaults applied"
 

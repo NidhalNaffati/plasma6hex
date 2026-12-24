@@ -30,13 +30,13 @@ print_error() {
 print_status "Starting Flatpak apps installation..."
 
 APPS=(
-    "com.discordapp.Discord"
     "com.github.IsmaelMartinez.teams_for_linux"
     "com.obsproject.Studio"
     "com.stremio.Stremio"
     "io.beekeeperstudio.Studio"
     "io.github.aandrew_me.ytdn"
     "org.filezillaproject.Filezilla"
+    "org.mozilla.thunderbird"
     "org.onlyoffice.desktopeditors"
     "org.videolan.VLC"
 )
