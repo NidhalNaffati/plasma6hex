@@ -43,7 +43,7 @@ thickness=48
 [PlasmaViews][Panel 243]
 alignment=132
 floating=1
-panelLengthMode=1
+panelLengthMode=0
 shell=org.kde.plasma.desktop
 
 [PlasmaViews][Panel 243][Defaults]
@@ -96,24 +96,6 @@ floating=1
 panelLengthMode=1
 
 [PlasmaViews][Panel 265][Defaults]
-thickness=48
-
-[PlasmaViews][Panel 295]
-alignment=2
-floating=1
-panelLengthMode=1
-shell=org.kde.plasma.desktop
-
-[PlasmaViews][Panel 295][Defaults]
-thickness=48
-
-[PlasmaViews][Panel 325]
-alignment=1
-floating=1
-panelLengthMode=1
-shell=org.kde.plasma.desktop
-
-[PlasmaViews][Panel 325][Defaults]
 thickness=48
 
 [PlasmaViews][Panel 39]

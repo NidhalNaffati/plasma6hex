@@ -50,19 +50,18 @@ offsetY=10
 useCustomButtonImage=true
 useSystemFontSettings=true
 
-[Containments][243][General]
-AppletOrder=361;244
-
-[Containments][295]
-activityId=
-formfactor=2
+[Containments][243][Applets][400]
 immutability=1
-lastScreen=0
-location=4
-plugin=org.kde.panel
-wallpaperplugin=org.kde.image
+plugin=org.kde.plasma.panelspacer
 
-[Containments][295][Applets][296]
+[Containments][243][Applets][401]
+immutability=1
+plugin=org.kde.plasma.panelspacer
+
+[Containments][243][General]
+AppletOrder=353;346;347;348;400;361;244;401;296;314
+
+[Containments][243][Applets][296]
 activityId=
 formfactor=2
 immutability=1
@@ -73,106 +72,106 @@ popupHeight=471
 popupWidth=432
 wallpaperplugin=org.kde.image
 
-[Containments][295][Applets][296][Applets][195][Configuration]
+[Containments][243][Applets][296][Applets][195][Configuration]
 PreloadWeight=42
 
-[Containments][295][Applets][296][Applets][298]
+[Containments][243][Applets][296][Applets][298]
 immutability=1
 plugin=org.kde.kdeconnect
 
-[Containments][295][Applets][296][Applets][299]
+[Containments][243][Applets][296][Applets][299]
 immutability=1
 plugin=org.kde.plasma.notifications
 
-[Containments][295][Applets][296][Applets][300]
+[Containments][243][Applets][296][Applets][300]
 immutability=1
 plugin=org.kde.plasma.vault
 
-[Containments][295][Applets][296][Applets][301]
+[Containments][243][Applets][296][Applets][301]
 immutability=1
 plugin=org.kde.plasma.keyboardindicator
 
-[Containments][295][Applets][296][Applets][302]
+[Containments][243][Applets][296][Applets][302]
 immutability=1
 plugin=org.kde.kscreen
 
-[Containments][295][Applets][296][Applets][303]
+[Containments][243][Applets][296][Applets][303]
 immutability=1
 plugin=org.kde.plasma.cameraindicator
 
-[Containments][295][Applets][296][Applets][304]
+[Containments][243][Applets][296][Applets][304]
 immutability=1
 plugin=org.kde.plasma.manage-inputmethod
 
-[Containments][295][Applets][296][Applets][305]
+[Containments][243][Applets][296][Applets][305]
 immutability=1
 plugin=org.kde.plasma.keyboardlayout
 
-[Containments][295][Applets][296][Applets][306][Configuration]
+[Containments][243][Applets][296][Applets][306][Configuration]
 PreloadWeight=42
 
-[Containments][295][Applets][296][Applets][307]
+[Containments][243][Applets][296][Applets][307]
 immutability=1
 plugin=org.kde.plasma.devicenotifier
 
-[Containments][295][Applets][296][Applets][308]
+[Containments][243][Applets][296][Applets][308]
 immutability=1
 plugin=org.kde.plasma.printmanager
 
-[Containments][295][Applets][296][Applets][309]
+[Containments][243][Applets][296][Applets][309]
 immutability=1
 plugin=org.kde.plasma.volume
 
-[Containments][295][Applets][296][Applets][309][Configuration][General]
+[Containments][243][Applets][296][Applets][309][Configuration][General]
 migrated=true
 
-[Containments][295][Applets][296][Applets][310]
+[Containments][243][Applets][296][Applets][310]
 immutability=1
 plugin=org.kde.plasma.brightness
 
-[Containments][295][Applets][296][Applets][311]
+[Containments][243][Applets][296][Applets][311]
 immutability=1
 plugin=org.kde.plasma.networkmanagement
 
-[Containments][295][Applets][296][Applets][312]
+[Containments][243][Applets][296][Applets][312]
 immutability=1
 plugin=org.kde.plasma.weather
 
-[Containments][295][Applets][296][Applets][313]
+[Containments][243][Applets][296][Applets][313]
 immutability=1
 plugin=org.kde.plasma.battery
 
-[Containments][295][Applets][296][Applets][355]
+[Containments][243][Applets][296][Applets][355]
 immutability=1
 plugin=org.kde.plasma.bluetooth
 
-[Containments][295][Applets][296][Applets][358]
+[Containments][243][Applets][296][Applets][358]
 immutability=1
 plugin=org.kde.plasma.clipboard
 
-[Containments][295][Applets][296][Applets][362]
+[Containments][243][Applets][296][Applets][362]
 immutability=1
 plugin=org.kde.plasma.dwellclicker
 
-[Containments][295][Applets][296][ConfigDialog]
+[Containments][243][Applets][296][ConfigDialog]
 DialogHeight=540
 DialogWidth=720
 
-[Containments][295][Applets][296][General]
+[Containments][243][Applets][296][General]
 disabledStatusNotifiers=Discover Notifier_org.kde.DiscoverNotifier
 extraItems=org.kde.plasma.notifications,org.kde.plasma.manage-inputmethod,org.kde.plasma.networkmanagement,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.plasma.devicenotifier,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.weather,org.kde.plasma.clipboard,org.kde.plasma.dwellclicker
 knownItems=org.kde.plasma.notifications,org.kde.plasma.manage-inputmethod,org.kde.plasma.clipboard,org.kde.plasma.networkmanagement,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.plasma.mediacontroller,org.kde.plasma.devicenotifier,org.kde.plasma.cameraindicator,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.weather,org.kde.plasma.dwellclicker
 shownItems=org.kde.plasma.clipboard
 
-[Containments][295][Applets][314]
+[Containments][243][Applets][314]
 immutability=1
 plugin=org.kde.plasma.digitalclock
 
-[Containments][295][Applets][314][Configuration]
+[Containments][243][Applets][314][Configuration]
 popupHeight=453
 popupWidth=564
 
-[Containments][295][Applets][314][Configuration][Appearance]
+[Containments][243][Applets][314][Configuration][Appearance]
 autoFontAndSize=false
 fontFamily=FiraCode Nerd Font
 fontSize=11
@@ -181,59 +180,47 @@ fontWeight=400
 showDate=false
 use24hFormat=2
 
-[Containments][295][Applets][314][Configuration][ConfigDialog]
+[Containments][243][Applets][314][Configuration][ConfigDialog]
 DialogHeight=540
 DialogWidth=720
 
-[Containments][295][General]
-AppletOrder=296;314
-
-[Containments][325]
-activityId=
-formfactor=2
-immutability=1
-lastScreen=0
-location=4
-plugin=org.kde.panel
-wallpaperplugin=org.kde.image
-
-[Containments][325][Applets][346]
+[Containments][243][Applets][346]
 immutability=1
 plugin=Chaac.Complete.Weather
 
-[Containments][325][Applets][346][Configuration]
+[Containments][243][Applets][346][Configuration]
 popupHeight=426
 popupWidth=350
 
-[Containments][325][Applets][346][Configuration][ConfigDialog]
+[Containments][243][Applets][346][Configuration][ConfigDialog]
 DialogHeight=540
 DialogWidth=720
 
-[Containments][325][Applets][346][Configuration][General]
+[Containments][243][Applets][346][Configuration][General]
 sizeFontConfig=10
 textweather=false
 
-[Containments][325][Applets][347]
+[Containments][243][Applets][347]
 immutability=1
 plugin=org.kde.plasma.panelspacer
 
-[Containments][325][Applets][347][Configuration][General]
+[Containments][243][Applets][347][Configuration][General]
 expanding=false
 length=10
 
-[Containments][325][Applets][348]
+[Containments][243][Applets][348]
 immutability=1
 plugin=plasmusic-toolbar
 
-[Containments][325][Applets][348][Configuration]
+[Containments][243][Applets][348][Configuration]
 popupHeight=476
 popupWidth=320
 
-[Containments][325][Applets][348][Configuration][ConfigDialog]
+[Containments][243][Applets][348][Configuration][ConfigDialog]
 DialogHeight=540
 DialogWidth=720
 
-[Containments][325][Applets][348][Configuration][General]
+[Containments][243][Applets][348][Configuration][General]
 commandsInPanel=false
 desktopWidgetBg=0
 panelControlsSizeRatio=0.7
@@ -244,16 +231,13 @@ skipBackwardControlInPanel=false
 skipForwardControlInPanel=false
 textScrollingBehaviour=2
 
-[Containments][325][Applets][353]
+[Containments][243][Applets][353]
 immutability=1
 plugin=org.kde.plasma.panelspacer
 
-[Containments][325][Applets][353][Configuration][General]
+[Containments][243][Applets][353][Configuration][General]
 expanding=false
 length=10
-
-[Containments][325][General]
-AppletOrder=353;346;347;348
 
 [Containments][354]
 ItemGeometries-1536x864=Applet-356:384,16,768,304,0;
